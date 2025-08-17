@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Wash Service</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #f4f7fa;
+      color: #333;
+    }
+    header {
+      background-color: #0077c8;
+      padding: 15px 30px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      cursor: pointer;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1518655048521-f130df041f66?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 0 20px;
+    }
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    }
+    .hero button {
+      background-color: #ff6600;
+      border: none;
+      color: white;
+      font-weight: bold;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 5px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(255,102,0,0.5);
+    }
+    .hero button:hover {
+      background-color: #e65c00;
+    }
+    .services {
+      max-width: 1200px;
+      margin: 40px auto;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 0 20px;
+    }
+    .service {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 300px;
+      padding: 20px;
+      text-align: center;
+    }
+    .service img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .service h3 {
+      margin-top: 15px;
+      margin-bottom: 10px;
+      color: #0077c8;
+    }
+    .service p {
+      color: #666;
+      font-size: 16px;
+      line-height: 1.4;
+    }
+    .booking-cta {
+      background-color: #0077c8;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      margin: 40px 0;
+    }
+    .booking-cta h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+    .booking-cta button {
+      background-color: #ff6600;
+      border: none;
+      padding: 15px 40px;
+      font-size: 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(255,102,0,0.6);
+    }
+    .booking-cta button:hover {
+      background-color: #e65c00;
+    }
+    footer {
+      background-color: #222;
+      color: #bbb;
+      text-align: center;
+      padding: 15px 20px;
+      font-size: 14px;
+    }
+    @media (max-width: 768px) {
+      .services {
+        flex-direction: column;
+        align-items: center;
+      }
+      .service {
+        width: 90%;
+      }
+      .hero h2 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CleanCar Wash</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#booking">Book Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Your Car Deserves the Best Shine</h2>
+    <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book a Wash</button>
+  </section>
+
+  <section id="services" class="services">
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1590080877777-464c68b3e153?auto=format&fit=crop&w=600&q=60" alt="Exterior Wash" />
+      <h3>Exterior Wash</h3>
+      <p>Quick and thorough exterior cleaning to keep your car sparkling clean.</p>
+    </div>
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=600&q=60" alt="Interior Cleaning" />
+      <h3>Interior Cleaning</h3>
+      <p>Deep cleaning for seats, dashboards, and carpets for a fresh interior.</p>
+    </div>
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=600&q=60" alt="Full Service" />
+      <h3>Full Service</h3>
+      <p>Complete wash including both exterior and interior with premium products.</p>
+    </div>
+  </section>
+
+  <section id="booking" class="booking-cta">
+    <h2>Ready to Give Your Car a Shine?</h2>
+    <button onclick="alert('Booking functionality coming soon!')">Book Your Wash</button>
+  </section>
+
+  <footer id="contact">
+    <p>Contact us: info@cleancarwash.com | Phone: +123 456 7890</p>
+    <p>&copy; 2025 CleanCar Wash. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
